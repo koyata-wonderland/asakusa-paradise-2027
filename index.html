@@ -159,6 +159,13 @@ strong{background:linear-gradient(transparent 62%,color-mix(in srgb,var(--accent
 .todo{border:2px dashed #c9a24a;background:#fff8e3;border-radius:12px;padding:18px 20px;color:#6b5420;font-size:15px}
 .todo b{display:block;color:#8a5a00;margin-bottom:4px}
 .video{aspect-ratio:16/9;display:grid;place-items:center;text-align:center}
+.art-sub{font-family:"Kaisei Decol",serif;font-size:22px;color:var(--accent);margin:36px 0 4px;text-align:center}
+.art-text{text-align:center;max-width:40em;margin:0 auto 22px;color:var(--sub)}
+figure{margin:0}
+.art-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.art-grid img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.art-wide{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+@media(max-width:820px){.art-grid{grid-template-columns:1fr 1fr;gap:16px}.art-wide{grid-template-columns:1fr}}
 .movie{position:relative;aspect-ratio:16/9;background:var(--ink);border:6px solid #fff;outline:2px solid var(--accent);outline-offset:4px;box-shadow:0 10px 24px rgba(0,0,0,.18)}
 .movie iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .movie-wrap{max-width:820px;margin:0 auto 40px}
@@ -366,20 +373,26 @@ footer b{color:var(--gold)}
       <h2>みんなで描く、舞台の幕</h2>
       <p class="lead">この公演の舞台幕には、台東区内の障害者施設の皆さんと一緒に作るアートを使います。</p>
     </div>
-    <div class="split">
-      <div>
-        <p>制作協力：台東区内障害者施設の皆様、台東区社会福祉協議会、NODD</p>
-        <div class="todo"><b>素材待ち（ここがいちばん大事な所です）</b>
-        ・どの施設の方と、何人くらいで作っているか<br>
-        ・何を描いているか（テーマ）、どんな道具・材料か<br>
-        ・作っている様子の写真や動画（顔を出してよい方の確認つき）<br>
-        ・参加した方のひとこと<br>
-        教えてもらえれば、10代でも読める文にまとめます。</div>
-      </div>
-      <div class="media">
-        <div class="todo video"><div><b>写真・動画を入れる場所</b>制作の様子</div></div>
-      </div>
+    <h3 class="art-sub">絵を描くワークショップ</h3>
+    <p class="art-text">机いっぱいに紙と絵の具を広げて、鹿や動物、山や川など、思い思いの絵を描きます。</p>
+    <div class="art-grid">
+      <figure class="frame"><img src="images/ws-hands.jpg" alt="色えんぴつで動物の絵を描く手元" loading="lazy"><figcaption class="cap">色えんぴつで、動物の顔を描く</figcaption></figure>
+      <figure class="frame r"><img src="images/ws-deer.jpg" alt="鹿の絵に色をぬる参加者" loading="lazy"><figcaption class="cap">鹿の絵に、少しずつ色をのせて</figcaption></figure>
+      <figure class="frame"><img src="images/ws-paint.jpg" alt="絵の具で青や緑をぬる様子" loading="lazy"><figcaption class="cap">青や緑の絵の具で、大きく</figcaption></figure>
+      <figure class="frame r"><img src="images/ws-room1.jpg" alt="ワークショップの会場の様子" loading="lazy"><figcaption class="cap">みんなで、ひとつの部屋で</figcaption></figure>
+      <figure class="frame"><img src="images/ws-room2.jpg" alt="スタッフと一緒に絵を描く参加者たち" loading="lazy"><figcaption class="cap">スタッフも一緒に</figcaption></figure>
+      <figure class="frame r"><img src="images/art-exhibit.jpg" alt="会場に飾られた参加者の絵" loading="lazy"><figcaption class="cap">できあがった絵は、会場にも飾りました</figcaption></figure>
     </div>
+
+    <h3 class="art-sub">絵が、舞台の背景になる</h3>
+    <p class="art-text">2025年5月、大分県豊後大野市での『浅草パラダイス』では、皆さんの絵を組み合わせた大きな背景幕の前で、出演者が歌い、踊りました。2027年の浅草公会堂でも、皆さんと作る幕が舞台を彩ります。</p>
+    <div class="art-wide">
+      <figure class="frame"><img src="images/art-stage1.jpg" alt="絵で作った背景幕の前で踊る出演者たち" loading="lazy"><figcaption class="cap">2025年5月　大分県豊後大野市での公演</figcaption></figure>
+      <figure class="frame r"><img src="images/art-stage2.jpg" alt="背景幕の前に並ぶ出演者たち" loading="lazy"><figcaption class="cap">背景幕の前に、出演者がそろって</figcaption></figure>
+    </div>
+
+    <p class="art-text" style="margin-top:28px">制作協力：台東区内障害者施設の皆様、台東区社会福祉協議会、NODD</p>
+    <div class="todo"><b>素材待ち</b>参加した方のひとこと、2027年の幕の制作の進み具合（写真・動画）があれば、ここに足していきます。</div>
   </div>
 </section>
 <div class="band sakura"></div>
@@ -394,6 +407,7 @@ footer b{color:var(--gold)}
     </div>
     <ul class="timeline">
       <li class="done"><span class="d">1996年9月15日</span><h3>麻生子八咫、10歳でデビュー</h3><p>浅草・木馬亭の舞台に立ちました。ここから30年。</p></li>
+      <li class="done"><span class="d">2025年5月</span><h3>大分県豊後大野市で『浅草パラダイス』</h3><p>障害のある皆さんの絵を、舞台の背景幕に使いました。</p></li>
       <li class="done"><span class="d">2026年12月</span><h3>チケット発売</h3><p>イープラス・カンフェティほかで発売中です。</p></li>
       <li><span class="d">日付は未定</span><h3>舞台幕アートの制作</h3><p>【素材待ち】制作の進み具合を、写真つきで足していきます。</p></li>
       <li><span class="d">日付は未定</span><h3>けいこ</h3><p>【素材待ち】出演者のけいこの様子など。</p></li>

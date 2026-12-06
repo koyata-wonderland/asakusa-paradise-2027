@@ -213,6 +213,21 @@ footer b{color:var(--gold)}
 .sticky-buy .a1{background:var(--yamabuki);color:var(--ink)}
 .sticky-buy .a2{background:var(--paper);color:var(--ebicha)}
 @media(max-width:820px){.sticky-buy{display:flex}}
+.cast .pf{font:inherit;background:#fff;border:2px solid var(--c);border-radius:99px;padding:3px 14px;font-size:15px;font-weight:700;color:var(--ink);cursor:pointer}
+.cast .pf:hover{background:var(--c);color:#fff}
+.cast .pf:hover em{color:#fff}
+.cast .pf em{font-style:normal;color:var(--sub);font-size:12px;margin-left:4px;font-weight:500}
+.pf.more{margin-top:10px;font:inherit;font-size:14px;font-weight:900;background:var(--c);color:#fff;border:0;border-radius:99px;padding:5px 14px;cursor:pointer}
+dialog.prof{border:3px double var(--ebicha);border-radius:18px;padding:0;max-width:520px;width:calc(100% - 32px);background:var(--paper);color:var(--ink)}
+dialog.prof::backdrop{background:rgba(43,15,50,.6)}
+.prof .in{padding:26px 22px 22px;max-height:80vh;overflow:auto}
+.prof .x{position:absolute;top:8px;right:10px;border:0;background:none;font-size:30px;line-height:1;cursor:pointer;color:var(--ebicha)}
+.prof img{width:140px;height:140px;object-fit:cover;object-position:center 20%;border-radius:50%;display:block;margin:0 auto 12px;border:3px solid var(--yamabuki)}
+.prof .role{display:inline-block;font-size:12px;font-weight:900;color:#fff;background:var(--ebicha);border-radius:99px;padding:1px 10px}
+.prof h3{font-family:"Zen Antique Soft",serif;font-size:28px;margin:6px 0 10px}
+.prof p{margin:0 0 12px;line-height:1.9}
+.prof .wait{color:var(--sub)}
+.prof .btn{margin-top:8px}
 </style>
 </head>
 <body>
@@ -435,15 +450,15 @@ footer b{color:var(--gold)}
     <div class="head">
       <span class="en">CAST</span>
       <h2>出演者</h2>
-      <p class="lead">活弁士ふたりと音楽監督を中心に、歌・踊り・演奏のみなさんが集まります。</p>
+      <p class="lead">活弁士ふたりと音楽監督を中心に、歌・踊り・演奏のみなさんが集まります。<br>名前を押すと、プロフィールが見られます。</p>
     </div>
     <div class="leads">
-      <div class="person" style="--c:var(--asagi)"><img src="images/yata.jpg" alt="あそう八咫"><div><span class="role">活弁士</span><div class="nm">あそう八咫<small>（やた）</small></div><p>麻生子八咫の父で師匠。2005年から子八咫と「活弁教室」を主宰し、次の世代を育てています。</p></div></div>
-      <div class="person" style="--c:var(--shu)"><img src="images/koyata-stage.jpg" alt="あそう子八咫"><div><span class="role">活弁士・総合演出</span><div class="nm">あそう子八咫<small>（こやた）</small></div><p>父・麻生八咫の活弁を観て育ち、10歳で浅草木馬亭にてデビュー。日本語・英語で活弁を行います。</p></div></div>
-      <div class="person" style="--c:var(--murasaki)"><img src="images/yamada.jpg" alt="山田武彦"><div><span class="role">音楽監督・ピアノ</span><div class="nm">山田武彦</div><p>東京藝術大学教授。2017年から浅草オペラの企画で、麻生八咫・子八咫と共演しています。</p></div></div>
+      <div class="person" style="--c:var(--asagi)"><img src="images/yata.jpg" alt="あそう八咫"><div><span class="role">活弁士</span><div class="nm">あそう八咫<small>（やた）</small></div><p>麻生子八咫の父で師匠。2005年から子八咫と「活弁教室」を主宰し、次の世代を育てています。</p><button type="button" class="pf more" data-n="あそう八咫" data-r="活弁士">プロフィールを見る ＋</button></div></div>
+      <div class="person" style="--c:var(--shu)"><img src="images/koyata-stage.jpg" alt="あそう子八咫"><div><span class="role">活弁士・総合演出</span><div class="nm">あそう子八咫<small>（こやた）</small></div><p>父・麻生八咫の活弁を観て育ち、10歳で浅草木馬亭にてデビュー。日本語・英語で活弁を行います。</p><button type="button" class="pf more" data-n="あそう子八咫" data-r="活弁士・総合演出">プロフィールを見る ＋</button></div></div>
+      <div class="person" style="--c:var(--murasaki)"><img src="images/yamada.jpg" alt="山田武彦"><div><span class="role">音楽監督・ピアノ</span><div class="nm">山田武彦</div><p>東京藝術大学教授。2017年から浅草オペラの企画で、麻生八咫・子八咫と共演しています。</p><button type="button" class="pf more" data-n="山田武彦" data-r="音楽監督・ピアノ">プロフィールを見る ＋</button></div></div>
     </div>
     <div class="cast" style="--c:var(--sakura)">
-      <span>浅川荘子<em>ソプラノ</em></span><span>木村未希<em>ソプラノ</em></span><span>関 定子<em>ソプラノ</em></span><span>根岸奏好<em>ソプラノ</em></span><span>橋本美香<em>ソプラノ</em></span><span>宮澤那名子<em>ソプラノ</em></span><span>栗田真帆<em>メゾソプラノ</em></span><span>男澤友泰<em>バリトン</em></span><span>佐藤 圭<em>テノール</em></span><span>富澤祥行<em>テノール</em></span><span>仙若<em>太神楽</em></span><span>西崎櫻鼓<em>日本舞踊家</em></span><span>Mayu<em>ダンサー</em></span><span>龍星<em>ダンサー</em></span><span>関根まこと<em>和太鼓</em></span><span>丸山益江<em>ヴァイオリン</em></span><span>元永 拓<em>尺八</em></span><span>大至伸行<em>相撲甚句・スペシャルゲスト</em></span>
+      <button type="button" class="pf" data-n="浅川荘子" data-r="ソプラノ">浅川荘子<em>ソプラノ</em></button><button type="button" class="pf" data-n="木村未希" data-r="ソプラノ">木村未希<em>ソプラノ</em></button><button type="button" class="pf" data-n="関 定子" data-r="ソプラノ">関 定子<em>ソプラノ</em></button><button type="button" class="pf" data-n="根岸奏好" data-r="ソプラノ">根岸奏好<em>ソプラノ</em></button><button type="button" class="pf" data-n="橋本美香" data-r="ソプラノ">橋本美香<em>ソプラノ</em></button><button type="button" class="pf" data-n="宮澤那名子" data-r="ソプラノ">宮澤那名子<em>ソプラノ</em></button><button type="button" class="pf" data-n="栗田真帆" data-r="メゾソプラノ">栗田真帆<em>メゾソプラノ</em></button><button type="button" class="pf" data-n="男澤友泰" data-r="バリトン">男澤友泰<em>バリトン</em></button><button type="button" class="pf" data-n="佐藤 圭" data-r="テノール">佐藤 圭<em>テノール</em></button><button type="button" class="pf" data-n="富澤祥行" data-r="テノール">富澤祥行<em>テノール</em></button><button type="button" class="pf" data-n="仙若" data-r="太神楽">仙若<em>太神楽</em></button><button type="button" class="pf" data-n="西崎櫻鼓" data-r="日本舞踊家">西崎櫻鼓<em>日本舞踊家</em></button><button type="button" class="pf" data-n="Mayu" data-r="ダンサー">Mayu<em>ダンサー</em></button><button type="button" class="pf" data-n="龍星" data-r="ダンサー">龍星<em>ダンサー</em></button><button type="button" class="pf" data-n="関根まこと" data-r="和太鼓">関根まこと<em>和太鼓</em></button><button type="button" class="pf" data-n="丸山益江" data-r="ヴァイオリン">丸山益江<em>ヴァイオリン</em></button><button type="button" class="pf" data-n="元永 拓" data-r="尺八">元永 拓<em>尺八</em></button><button type="button" class="pf" data-n="大至伸行" data-r="相撲甚句・スペシャルゲスト">大至伸行<em>相撲甚句・スペシャルゲスト</em></button>
     </div>
     <p class="note" style="text-align:center">総合演出：麻生子八咫／浅草オペラ演出：齊藤忠生／演出補：鐵京子・島田道生／舞台監督：小林正昭／映像エンジニア：高野邦俊（株式会社銀座サクラヤ）</p>
   </div>
@@ -493,6 +508,36 @@ footer b{color:var(--gold)}
 (function(){var b=document.querySelector('.menu-btn'),n=document.querySelector('.topbar nav');if(!b||!n)return;
 b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.querySelector('.t').textContent=o?'閉じる':'メニュー';});
 n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.querySelector('.t').textContent='メニュー';});});})();
+</script>
+<dialog class="prof" id="prof" aria-label="出演者のプロフィール">
+  <button type="button" class="x" aria-label="閉じる">×</button>
+  <div class="in"><div id="prof-body"></div>
+    <a class="btn main" href="https://eplus.jp/sf/detail/4640080001-P0030001" target="_blank" rel="noopener"><span>チケットを買う（イープラス）</span><span class="arrow">→</span></a>
+  </div>
+</dialog>
+<script>
+/* 出演者のプロフィール。届いたものから、ここに書き足していきます。
+   photo：images フォルダの写真（なければ空）／text：プロフィール文／link：くわしいページ（なければ空） */
+const PROFILES={
+  "あそう八咫":{photo:"images/yata.jpg",text:"麻生子八咫の父で師匠。2005年から子八咫と「活弁教室」を主宰し、次の世代を育てています。",link:""},
+  "あそう子八咫":{photo:"images/koyata-stage.jpg",text:"父・麻生八咫の活弁を観て育ち、10歳で浅草木馬亭にてデビュー。日本語・英語で活弁を行います。",link:""},
+  "山田武彦":{photo:"images/yamada.jpg",text:"東京藝術大学教授。2017年から浅草オペラの企画で、麻生八咫・子八咫と共演しています。",link:""}
+};
+(function(){
+  const d=document.getElementById('prof'),b=document.getElementById('prof-body');
+  const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  document.querySelectorAll('.pf').forEach(el=>el.addEventListener('click',()=>{
+    const n=el.dataset.n,r=el.dataset.r,p=PROFILES[n]||{};
+    let html='';
+    if(p.photo) html+='<img src="'+p.photo+'" alt="'+esc(n)+'">';
+    html+='<span class="role">'+esc(r)+'</span><h3>'+esc(n)+'</h3>';
+    html+=p.text?'<p>'+esc(p.text)+'</p>':'<p class="wait">プロフィールは、ただいま準備中です。</p>';
+    if(p.link) html+='<p><a href="'+p.link+'" target="_blank" rel="noopener">くわしいプロフィールを見る →</a></p>';
+    b.innerHTML=html; d.showModal();
+  }));
+  d.querySelector('.x').addEventListener('click',()=>d.close());
+  d.addEventListener('click',e=>{if(e.target===d)d.close();});
+})();
 </script>
 </body>
 </html>

@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>浅草パラダイス2027</title>
+<meta name="description" content="2027年5月1日（土）浅草公会堂。麻生子八咫 デビュー30周年記念『2027 活弁と浅草オペラの浅草パラダイス』演目『天岩戸伝説2027』">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- 字体：見出し＝Zen Antique Soft（明治・大正の活字の雰囲気）／飾り＝Kaisei Decol（レトロな明朝）／英字＝Limelight（大正期のアール・デコ）／本文＝Zen Maru Gothic（10代にも読みやすい丸ゴシック） -->
+<link href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@700&family=Limelight&family=Zen+Antique+Soft&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ebicha:#7a2e26;   /* 海老茶：女学生の袴の色 */
+  --murasaki:#4e2259; /* 古代紫 */
+  --fuji:#a184c4;     /* 藤色 */
+  --asagi:#2a8a98;    /* 浅葱 */
+  --yamabuki:#f2b632; /* 山吹 */
+  --sakura:#f2b5c0;   /* 桜 */
+  --shu:#d4453a;      /* 朱 */
+  --wakakusa:#86b04a; /* 若草 */
+  --paper:#fbf3e2;    /* 生成りの紙 */
+  --ink:#2b1d1a;
+  --sub:#5e4b44;
+  --gold:#e9c46a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Zen Maru Gothic",system-ui,sans-serif;font-weight:500;font-size:17px;line-height:1.95;letter-spacing:.03em}
+img{max-width:100%;display:block}
+a{color:var(--ebicha)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+rt{font-size:.5em}
+
+/* ── 柄（CSSだけで描く） ── */
+.yagasuri{ /* 矢絣 */
+  background-color:var(--murasaki);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpolygon points='0,0 20,10 20,30 0,20' fill='%23a184c4'/%3E%3Cpolygon points='20,30 40,20 40,40 20,50' fill='%23a184c4'/%3E%3Cpolygon points='20,-10 40,-20 40,0 20,10' fill='%23a184c4'/%3E%3C/svg%3E");
+  background-size:40px 40px;
+}
+.band{height:18px}
+.band.sakura{background-color:var(--sakura);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpolygon points='0,0 20,10 20,30 0,20' fill='%23ffffff' fill-opacity='.55'/%3E%3Cpolygon points='20,30 40,20 40,40 20,50' fill='%23ffffff' fill-opacity='.55'/%3E%3Cpolygon points='20,-10 40,-20 40,0 20,10' fill='%23ffffff' fill-opacity='.55'/%3E%3C/svg%3E");background-size:18px 18px}
+.ichimatsu{background:conic-gradient(var(--ink) 25%,var(--yamabuki) 0 50%,var(--ink) 0 75%,var(--yamabuki) 0) 0 0/24px 24px}
+.stripes{background:repeating-linear-gradient(90deg,var(--shu) 0 22px,var(--yamabuki) 22px 44px,var(--asagi) 44px 66px,var(--murasaki) 66px 88px,var(--wakakusa) 88px 110px,var(--sakura) 110px 132px)}
+
+/* ── 見出し ── */
+.head{text-align:center;margin-bottom:30px}
+.head .en{font-family:"Limelight",serif;font-size:15px;letter-spacing:.22em;color:var(--accent,var(--ebicha));display:inline-flex;align-items:center;gap:12px}
+.head .en::before,.head .en::after{content:"";width:34px;height:2px;background:currentColor;box-shadow:0 5px 0 currentColor}
+.head h2{font-family:"Zen Antique Soft",serif;font-weight:400;font-size:clamp(28px,5.4vw,42px);line-height:1.35;margin:6px 0 4px;color:var(--ink)}
+.head .lead{color:var(--sub);margin:6px auto 0;max-width:40em}
+section{padding:76px 0;position:relative}
+section.tint{background:var(--tint,#fdf0e0)}
+.c-about{--tint:#f6e9f3}
+.c-asakusa{--tint:#fde6dc}
+.c-story{--tint:#eee6f6}
+.c-info{--tint:#f8ead2}
+
+/* 色分け（章ごとに色を変える） */
+.c-ticket{--accent:var(--shu)}
+.c-about{--accent:var(--murasaki)}
+.c-katsuben{--accent:var(--asagi)}
+.c-asakusa{--accent:var(--shu)}
+.c-art{--accent:var(--wakakusa)}
+.c-story{--accent:var(--murasaki)}
+.c-cast{--accent:#c9637a}
+.c-info{--accent:var(--ebicha)}
+
+/* ── 上の帯 ── */
+.topbar{position:sticky;top:0;z-index:20;background:var(--ink);color:var(--paper);border-bottom:3px solid var(--yamabuki)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.topbar .logo{font-family:"Kaisei Decol",serif;font-size:18px;color:var(--gold);text-decoration:none;white-space:nowrap}
+.topbar nav{display:flex;gap:18px;font-size:14px;font-weight:700}
+.topbar nav a{color:var(--paper);text-decoration:none}
+.topbar nav a:hover{color:var(--yamabuki)}
+.topbar .buy-mini{background:var(--shu);color:#fff;padding:6px 16px;border-radius:99px;font-weight:900;font-size:14px;text-decoration:none;white-space:nowrap;border:2px solid var(--yamabuki)}
+@media(max-width:820px){.topbar nav{display:none}}
+
+/* ── 最初の画面 ── */
+.hero{color:var(--paper);padding:0}
+.hero .inner{background:linear-gradient(180deg,rgba(43,15,50,.78),rgba(43,15,50,.9));padding:46px 0 60px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.hero .poster{border:6px solid var(--paper);outline:2px solid var(--yamabuki);outline-offset:6px;box-shadow:0 20px 40px rgba(0,0,0,.4);transform:rotate(1.5deg)}
+.hero .badge{display:inline-block;background:var(--sakura);color:var(--ebicha);font-weight:900;font-size:14px;padding:4px 14px;border-radius:99px}
+.hero .year{font-family:"Limelight",serif;font-size:28px;color:var(--yamabuki);letter-spacing:.2em;margin-top:16px}
+.hero h1{font-family:"Zen Antique Soft",serif;font-weight:400;font-size:clamp(30px,4.4vw,48px);line-height:1.3;margin:2px 0 10px;word-break:keep-all;text-shadow:3px 3px 0 var(--shu)}
+.hero .play{font-family:"Kaisei Decol",serif;font-size:21px;color:var(--gold);margin:0 0 20px}
+.hero .when{display:flex;align-items:center;gap:16px;border-top:2px solid var(--yamabuki);border-bottom:2px solid var(--yamabuki);padding:12px 0;margin:0 0 24px}
+.hero .when .date{font-family:"Limelight",serif;font-size:clamp(30px,5.5vw,44px);line-height:1;color:#fff}
+.hero .when .date small{font-family:"Zen Maru Gothic";font-size:.45em;font-weight:900;background:var(--shu);border-radius:50%;width:1.9em;height:1.9em;display:inline-grid;place-items:center;vertical-align:middle;margin-left:6px}
+.hero .when p{margin:0;font-weight:700;line-height:1.6}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero .poster{max-width:400px;margin:10px auto 0}}
+
+/* ── 買うボタン ── */
+.buy{display:grid;gap:12px}
+.btn{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:15px 20px;border-radius:12px;text-decoration:none;font-weight:900;font-size:18px;line-height:1.4;transition:transform .15s,box-shadow .15s;box-shadow:0 4px 0 rgba(0,0,0,.25)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 rgba(0,0,0,.25)}
+.btn small{display:block;font-weight:500;font-size:13px}
+.btn.main{background:var(--yamabuki);color:var(--ink)}
+.btn.second{background:var(--paper);color:var(--ebicha)}
+.btn .arrow{font-size:22px}
+
+/* ── チケット ── */
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:0 0 30px}
+.price{background:#fff;border:3px double var(--accent);border-radius:14px;padding:22px;text-align:center;position:relative}
+.price .name{font-family:"Kaisei Decol",serif;font-size:22px}
+.price .yen{font-family:"Limelight",serif;font-size:46px;color:var(--shu);line-height:1.2}
+.price .yen span{font-family:"Zen Maru Gothic";font-size:20px;font-weight:900}
+.price .where{color:var(--sub);font-size:15px}
+.price.free .yen{color:var(--asagi)}
+.price.free{border-color:var(--asagi)}
+.ways{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.way{background:#fff;border-radius:14px;padding:20px;border-top:6px solid var(--c);box-shadow:0 2px 0 rgba(0,0,0,.06)}
+.way h3{margin:0 0 4px;font-size:18px}
+.way p{margin:0 0 12px;font-size:15px;color:var(--sub)}
+.way .btn{font-size:16px;padding:12px 16px;background:var(--c);color:#fff}
+.note{font-size:14px;color:var(--sub);margin-top:18px}
+@media(max-width:640px){.prices,.ways{grid-template-columns:1fr}}
+
+/* ── 3つの見どころ ── */
+.points{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.point{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 6px 0 var(--c)}
+.point img{aspect-ratio:4/3;object-fit:cover;width:100%;border-bottom:5px solid var(--c)}
+.point div{padding:16px 20px 20px}
+.point h3{font-family:"Zen Antique Soft",serif;font-weight:400;margin:0 0 4px;font-size:24px;color:var(--c)}
+.point p{margin:0;font-size:15px}
+@media(max-width:820px){.points{grid-template-columns:1fr}}
+
+/* ── 説明の段 ── */
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:start}
+.split.rev{grid-template-columns:1fr 1.1fr}
+.split.rev .media{order:2}
+.frame{background:#fff;padding:10px 10px 6px;box-shadow:0 8px 20px rgba(0,0,0,.12);transform:rotate(-1.2deg)}
+.frame.r{transform:rotate(1.4deg)}
+.frame .cap{font-size:13px;color:var(--sub);margin:6px 2px 0;text-align:center}
+.media .frame + .frame{margin-top:22px}
+@media(max-width:820px){.split,.split.rev{grid-template-columns:1fr}.split.rev .media{order:0}}
+.bubble{background:#fff;border:2px solid var(--accent);border-radius:18px;padding:14px 20px;margin:20px 0;font-family:"Kaisei Decol",serif;font-size:18px;position:relative}
+.bubble::after{content:"";position:absolute;left:30px;bottom:-12px;width:20px;height:20px;background:#fff;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(45deg)}
+strong{background:linear-gradient(transparent 62%,color-mix(in srgb,var(--accent) 30%,transparent) 0)}
+
+/* まだ素材がない所 */
+.todo{border:2px dashed #c9a24a;background:#fff8e3;border-radius:12px;padding:18px 20px;color:#6b5420;font-size:15px}
+.todo b{display:block;color:#8a5a00;margin-bottom:4px}
+.video{aspect-ratio:16/9;display:grid;place-items:center;text-align:center}
+.movie{position:relative;aspect-ratio:16/9;background:var(--ink);border:6px solid #fff;outline:2px solid var(--accent);outline-offset:4px;box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.movie iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.movie-wrap{max-width:820px;margin:0 auto 40px}
+.movie-wrap .cap{text-align:center;font-family:"Kaisei Decol",serif;margin-top:12px}
+
+/* ── できるまで ── */
+.timeline{list-style:none;margin:0 auto;padding:0;max-width:680px;border-left:4px dotted var(--accent);margin-left:max(10px,calc(50% - 340px))}
+.timeline li{position:relative;padding:0 0 28px 28px}
+.timeline li::before{content:"";position:absolute;left:-14px;top:5px;width:22px;height:22px;border-radius:50%;background:var(--paper);border:4px solid var(--accent)}
+.timeline li.done::before{background:var(--yamabuki)}
+.timeline .d{font-family:"Kaisei Decol",serif;color:var(--accent)}
+.timeline h3{margin:0;font-size:19px}
+.timeline p{margin:2px 0 0;font-size:15px;color:var(--sub)}
+
+/* ── 出演者 ── */
+.leads{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:30px}
+.person{background:#fff;border-radius:16px;overflow:hidden;border:3px double var(--c)}
+.person img{aspect-ratio:1/1;object-fit:cover;object-position:center 20%;width:100%}
+.person div{padding:14px 18px 18px}
+.person .role{display:inline-block;font-size:12px;font-weight:900;color:#fff;background:var(--c);border-radius:99px;padding:1px 10px}
+.person .nm{font-family:"Zen Antique Soft",serif;font-size:26px;line-height:1.4;margin-top:4px}
+.person .nm small{font-family:"Zen Maru Gothic";font-size:13px;color:var(--sub)}
+.person p{font-size:14px;margin:6px 0 0;line-height:1.85}
+.cast{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.cast span{background:#fff;border:2px solid var(--c);border-radius:99px;padding:3px 14px;font-size:15px;font-weight:700}
+.cast span em{font-style:normal;color:var(--sub);font-size:12px;margin-left:4px;font-weight:500}
+@media(max-width:820px){.leads{grid-template-columns:1fr}.person{display:grid;grid-template-columns:120px 1fr}.person img{height:100%}}
+
+/* ── 公演情報 ── */
+.info{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:3px double var(--ebicha);border-radius:14px;overflow:hidden}
+.info th,.info td{padding:14px 16px;border-bottom:1px solid #eadcc4;text-align:left;vertical-align:top}
+.info tr:last-child th,.info tr:last-child td{border-bottom:0}
+.info th{width:7.5em;background:#f6e7cf;font-size:15px;font-family:"Kaisei Decol",serif}
+footer{background:var(--ink);color:#e9dfd0;padding:40px 0 120px;font-size:13px;line-height:1.95}
+footer b{color:var(--gold)}
+
+/* スマホの下に出る買うボタン */
+.sticky-buy{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--ink);border-top:3px solid var(--yamabuki);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:none;gap:10px}
+.sticky-buy a{flex:1;text-align:center;padding:12px 6px;border-radius:10px;font-weight:900;text-decoration:none;font-size:15px}
+.sticky-buy .a1{background:var(--yamabuki);color:var(--ink)}
+.sticky-buy .a2{background:var(--paper);color:var(--ebicha)}
+@media(max-width:820px){.sticky-buy{display:flex}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo" href="#top">浅草パラダイス2027</a>
+    <nav>
+      <a href="#ticket">チケット</a>
+      <a href="#katsuben">活弁とは</a>
+      <a href="#asakusa">浅草とは</a>
+      <a href="#art">舞台幕アート</a>
+      <a href="#story">できるまで</a>
+      <a href="#cast">出演者</a>
+      <a href="sponsors.html">協賛</a>
+    </nav>
+    <a class="buy-mini" href="#ticket">チケットを買う</a>
+  </div>
+</header>
+
+<!-- 1. 最初の画面 -->
+<div class="hero yagasuri" id="top">
+  <div class="inner">
+    <div class="wrap">
+      <div>
+        <span class="badge">麻生子八咫 デビュー30周年記念</span>
+        <div class="year">2027</div>
+        <h1>活弁と浅草オペラの<br>浅草パラダイス</h1>
+        <p class="play">演目『天岩戸伝説2027』</p>
+        <div class="when">
+          <div class="date">5.1<small>土</small></div>
+          <p>2027年　14時開演（13時開場）<br>浅草公会堂</p>
+        </div>
+        <div class="buy">
+          <a class="btn main" href="https://eplus.jp/sf/detail/4640080001-P0030001" target="_blank" rel="noopener">
+            <span>イープラスで買う<small>指定席・自由席</small></span><span class="arrow">→</span></a>
+          <a class="btn second" href="http://confetti-web.com/@/asakusa_paradise2027" target="_blank" rel="noopener">
+            <span>カンフェティで買う<small>指定席・自由席</small></span><span class="arrow">→</span></a>
+        </div>
+      </div>
+      <img class="poster" src="images/poster.jpg" alt="浅草パラダイス2027のポスター。浅草の街と劇場が描かれたイラスト">
+    </div>
+  </div>
+</div>
+<div class="band stripes" style="height:10px"></div>
+
+<!-- 2. チケット -->
+<section id="ticket" class="c-ticket">
+  <div class="wrap">
+    <div class="head">
+      <span class="en">TICKET</span>
+      <h2>チケット</h2>
+      <p class="lead">席は2種類。ネット・電話・窓口・LINEで買えます。</p>
+    </div>
+
+    <div class="prices">
+      <div class="price"><div class="name">指定席</div><div class="yen">5,000<span>円</span></div><div class="where">1階・2階　自分の席が決まっています</div></div>
+      <div class="price free"><div class="name">自由席</div><div class="yen">4,000<span>円</span></div><div class="where">3階　当日、空いている席に座れます</div></div>
+    </div>
+
+    <div class="ways">
+      <div class="way" style="--c:var(--shu)">
+        <h3>イープラス（ネット）</h3>
+        <p>スマホ・パソコンから申し込めます。</p>
+        <a class="btn" href="https://eplus.jp/sf/detail/4640080001-P0030001" target="_blank" rel="noopener"><span>イープラスのページへ</span><span class="arrow">→</span></a>
+      </div>
+      <div class="way" style="--c:var(--murasaki)">
+        <h3>カンフェティ（ネット・電話）</h3>
+        <p>チケットセンター 050-3092-0051（平日10〜17時）</p>
+        <a class="btn" href="http://confetti-web.com/@/asakusa_paradise2027" target="_blank" rel="noopener"><span>カンフェティのページへ</span><span class="arrow">→</span></a>
+      </div>
+      <div class="way" style="--c:#06c755">
+        <h3>麻生子八咫の公式LINE</h3>
+        <p>公演情報やチケットの申し込みができます。</p>
+        <div class="todo"><b>素材待ち</b>公式LINEの友だち追加URL（チラシのQRコードの行き先）を教えてください。ボタンにします。</div>
+      </div>
+      <div class="way" style="--c:var(--asagi)">
+        <h3>電話・メール／窓口</h3>
+        <p>（株）あそう活弁　<a href="tel:0366709166">03-6670-9166</a>（平日10〜17時）<br>
+        <a href="mailto:asokatsuben.toiawase@gmail.com">asokatsuben.toiawase@gmail.com</a><br>
+        浅草公会堂 窓口（9〜17時・現金のみ）</p>
+      </div>
+    </div>
+    <p class="note">※事情により出演者が変更になる場合がございます。予めご了承ください。</p>
+  </div>
+</section>
+<div class="band sakura"></div>
+
+<!-- 3. どんな公演か -->
+<section class="tint c-about" id="about">
+  <div class="wrap">
+    <div class="head">
+      <span class="en">WHAT'S THIS?</span>
+      <h2>浅草の芸が、ひとつの舞台に。</h2>
+      <p class="lead">天岩戸（あまのいわと）の伝説になぞらえ、岩戸が開けば、舞台は三社祭さながらのにぎわいに。10歳で浅草木馬亭の舞台に立った麻生子八咫が、デビュー30周年を迎えてお届けする、浅草の芸能の玉手箱です。</p>
+    </div>
+    <div class="movie-wrap">
+      <div class="movie"><iframe src="https://www.youtube-nocookie.com/embed/8xzFiz6V7s8" title="浅草パラダイス2027 公演PV" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      <p class="cap">▶ まずは動画で、公演の雰囲気をどうぞ</p>
+    </div>
+    <div class="points">
+      <div class="point" style="--c:var(--asagi)"><img src="images/katsuben.jpg" alt="スクリーンの横で活弁士が語る様子"><div><h3>活弁</h3><p>声で映画を彩る、話芸。音のない昔の映画に、その場でせりふと語りがつきます。</p></div></div>
+      <div class="point" style="--c:var(--shu)"><img src="images/opera.jpg" alt="浅草オペラの舞台。歌い手たちが笑顔で並ぶ"><div><h3>浅草オペラ</h3><p>華やかな歌声。大正時代の浅草を沸かせた歌とお芝居を、生演奏で。</p></div></div>
+      <div class="point" style="--c:var(--wakakusa)"><img src="images/koyata-stage.jpg" alt="白い衣装で語る麻生子八咫"><div><h3>踊り・曲芸・和太鼓</h3><p>生演奏に踊り、曲芸も次々と飛び出します。最後まで目が離せません。</p></div></div>
+    </div>
+  </div>
+</section>
+<div class="band yagasuri"></div>
+
+<!-- 4. 活弁とは -->
+<section id="katsuben" class="c-katsuben">
+  <div class="wrap">
+    <div class="head">
+      <span class="en">WHAT IS KATSUBEN?</span>
+      <h2>活弁（かつべん）って？</h2>
+    </div>
+    <div class="split">
+      <div>
+        <p>昔の映画には、音がありませんでした。せりふも、音楽も入っていない「サイレント映画」です。</p>
+        <p>そこで、映画館には<strong>弁士（べんし）</strong>と呼ばれる語り手がいました。スクリーンの横に立ち、登場人物のせりふや物語の流れを、その場で声にしてお客さんに届けたのです。これが<strong>活弁</strong>です。</p>
+        <div class="bubble">スクリーンのそばから聞こえる声に、登場人物がまるで目の前でしゃべり出したよう。</div>
+        <p>同じ映画でも、弁士によって、その日によって、味わいが変わります。いまの言葉でいえば「ライブの実況と吹き替えを、ひとりで全部やる」ような芸です。</p>
+      </div>
+      <div class="media">
+        <div class="movie"><iframe src="https://www.youtube-nocookie.com/embed/-Usg7emqjKI" title="活弁の動画" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <p class="cap" style="text-align:center;font-size:13px;color:var(--sub);margin-top:10px">▶ 活弁を動画で見てみよう</p>
+        <div class="frame r" style="margin-top:22px"><img src="images/katsuben.jpg" alt="スクリーンの横の演台で語る活弁士"><p class="cap">スクリーンの横で語る活弁士</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="band sakura"></div>
+
+<!-- 5. 浅草とは -->
+<section class="tint c-asakusa" id="asakusa">
+  <div class="wrap">
+    <div class="head">
+      <span class="en">ASAKUSA</span>
+      <h2>浅草ってどんな街？</h2>
+    </div>
+    <div class="split rev">
+      <div class="media">
+        <div class="frame"><img src="images/koyata-asakusa.jpg" alt="浅草の参道で手を広げる麻生子八咫"><p class="cap">麻生子八咫と浅草の街</p></div>
+        <div class="frame r"><img src="images/opera.jpg" alt="浅草オペラの舞台"><p class="cap">浅草オペラの舞台</p></div>
+      </div>
+      <div>
+        <p>浅草は、雷門や浅草寺で知られる東京の下町です。でも、それだけではありません。むかしの浅草は、映画館や劇場がずらりと並ぶ、<strong>日本いちばんの「楽しみの街」</strong>でした。</p>
+        <p>映画には活弁がつき、劇場では<strong>浅草オペラ</strong>が大人気に。浅草オペラは、西洋のオペラを、親しみやすい歌やお芝居に仕立てた浅草生まれの芸能です。</p>
+        <p>そして毎年5月には、浅草神社の<strong>三社祭</strong>。お神輿（みこし）が街を練り歩き、浅草がいちばん熱くなる季節です。この公演は、その5月の浅草で開かれます。</p>
+        <div class="todo"><b>確認したいこと</b>浅草の歴史の書き方（「日本いちばんの楽しみの街」などの言い方、年代の入れ方）を、こやたさんの言葉で直してください。古い浅草の写真や絵があれば、ここに入れます。</div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="band yagasuri"></div>
+
+<!-- 6. 障害者アートの舞台幕 -->
+<section id="art" class="c-art">
+  <div class="wrap">
+    <div class="head">
+      <span class="en">STAGE ART</span>
+      <h2>みんなで描く、舞台の幕</h2>
+      <p class="lead">この公演の舞台幕には、台東区内の障害者施設の皆さんと一緒に作るアートを使います。</p>
+    </div>
+    <div class="split">
+      <div>
+        <p>制作協力：台東区内障害者施設の皆様、台東区社会福祉協議会、NODD</p>
+        <div class="todo"><b>素材待ち（ここがいちばん大事な所です）</b>
+        ・どの施設の方と、何人くらいで作っているか<br>
+        ・何を描いているか（テーマ）、どんな道具・材料か<br>
+        ・作っている様子の写真や動画（顔を出してよい方の確認つき）<br>
+        ・参加した方のひとこと<br>
+        教えてもらえれば、10代でも読める文にまとめます。</div>
+      </div>
+      <div class="media">
+        <div class="todo video"><div><b>写真・動画を入れる場所</b>制作の様子</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="band sakura"></div>
+
+<!-- 7. できるまで -->
+<section class="tint c-story" id="story">
+  <div class="wrap">
+    <div class="head">
+      <span class="en">MAKING</span>
+      <h2>公演ができるまで</h2>
+      <p class="lead">本番までの準備を、ここで少しずつお知らせします。</p>
+    </div>
+    <ul class="timeline">
+      <li class="done"><span class="d">1996年9月15日</span><h3>麻生子八咫、10歳でデビュー</h3><p>浅草・木馬亭の舞台に立ちました。ここから30年。</p></li>
+      <li class="done"><span class="d">2026年12月</span><h3>チケット発売</h3><p>イープラス・カンフェティほかで発売中です。</p></li>
+      <li><span class="d">日付は未定</span><h3>舞台幕アートの制作</h3><p>【素材待ち】制作の進み具合を、写真つきで足していきます。</p></li>
+      <li><span class="d">日付は未定</span><h3>けいこ</h3><p>【素材待ち】出演者のけいこの様子など。</p></li>
+      <li><span class="d">2027年5月1日（土）</span><h3>本番　浅草公会堂</h3><p>14時開演（13時開場）</p></li>
+    </ul>
+  </div>
+</section>
+<div class="band yagasuri"></div>
+
+<!-- 8. 出演者 -->
+<section id="cast" class="c-cast">
+  <div class="wrap">
+    <div class="head">
+      <span class="en">CAST</span>
+      <h2>出演者</h2>
+      <p class="lead">活弁士ふたりと音楽監督を中心に、歌・踊り・演奏のみなさんが集まります。</p>
+    </div>
+    <div class="leads">
+      <div class="person" style="--c:var(--asagi)"><img src="images/yata.jpg" alt="あそう八咫"><div><span class="role">活弁士</span><div class="nm">あそう八咫<small>（やた）</small></div><p>麻生子八咫の父で師匠。2005年から子八咫と「活弁教室」を主宰し、次の世代を育てています。</p></div></div>
+      <div class="person" style="--c:var(--shu)"><img src="images/koyata-stage.jpg" alt="あそう子八咫"><div><span class="role">活弁士・総合演出</span><div class="nm">あそう子八咫<small>（こやた）</small></div><p>父・麻生八咫の活弁を観て育ち、10歳で浅草木馬亭にてデビュー。日本語・英語で活弁を行います。</p></div></div>
+      <div class="person" style="--c:var(--murasaki)"><img src="images/yamada.jpg" alt="山田武彦"><div><span class="role">音楽監督・ピアノ</span><div class="nm">山田武彦</div><p>東京藝術大学教授。2017年から浅草オペラの企画で、麻生八咫・子八咫と共演しています。</p></div></div>
+    </div>
+    <div class="cast" style="--c:var(--sakura)">
+      <span>浅川荘子<em>ソプラノ</em></span><span>木村未希<em>ソプラノ</em></span><span>関 定子<em>ソプラノ</em></span><span>根岸奏好<em>ソプラノ</em></span><span>橋本美香<em>ソプラノ</em></span><span>宮澤那名子<em>ソプラノ</em></span><span>栗田真帆<em>メゾソプラノ</em></span><span>男澤友泰<em>バリトン</em></span><span>佐藤 圭<em>テノール</em></span><span>富澤祥行<em>テノール</em></span><span>仙若<em>太神楽</em></span><span>西崎櫻鼓<em>日本舞踊家</em></span><span>Mayu<em>ダンサー</em></span><span>龍星<em>ダンサー</em></span><span>関根まこと<em>和太鼓</em></span><span>丸山益江<em>ヴァイオリン</em></span><span>元永 拓<em>尺八</em></span><span>大至伸行<em>相撲甚句・スペシャルゲスト</em></span>
+    </div>
+    <p class="note" style="text-align:center">総合演出：麻生子八咫／浅草オペラ演出：齊藤忠生／演出補：鐵京子・島田道生／舞台監督：小林正昭／映像エンジニア：高野邦俊（株式会社銀座サクラヤ）</p>
+  </div>
+</section>
+<div class="band sakura"></div>
+
+<!-- 9. 公演情報 -->
+<section class="tint c-info" id="info">
+  <div class="wrap">
+    <div class="head">
+      <span class="en">INFORMATION</span>
+      <h2>公演情報</h2>
+    </div>
+    <table class="info">
+      <tr><th>公演名</th><td>2027 活弁と浅草オペラの浅草パラダイス<br>麻生子八咫 デビュー30周年記念　演目『天岩戸伝説2027』</td></tr>
+      <tr><th>日時</th><td>2027年5月1日（土）14時開演（13時開場）</td></tr>
+      <tr><th>会場</th><td>浅草公会堂（東京都台東区浅草1-38-6）<br><a href="https://www.google.com/maps/search/?api=1&query=浅草公会堂" target="_blank" rel="noopener">地図を開く</a></td></tr>
+      <tr><th>料金</th><td>指定席 5,000円（1階・2階）／自由席 4,000円（3階）</td></tr>
+      <tr><th>お問い合わせ</th><td>（株）あそう活弁　03-6670-9166（平日10〜17時）</td></tr>
+    </table>
+    <div class="buy" style="margin:26px auto 0;max-width:520px">
+      <a class="btn main" href="https://eplus.jp/sf/detail/4640080001-P0030001" target="_blank" rel="noopener"><span>イープラスで買う</span><span class="arrow">→</span></a>
+      <a class="btn second" style="border:2px solid var(--ebicha)" href="http://confetti-web.com/@/asakusa_paradise2027" target="_blank" rel="noopener"><span>カンフェティで買う</span><span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<div class="band ichimatsu" style="height:24px"></div>
+<footer>
+  <div class="wrap">
+    <p><b>主催</b>　株式会社あそう活弁</p>
+    <p><b>後援</b>　台東区、浅草観光連盟、浅草商店連合会、浅草活弁祭り実行委員会</p>
+    <p><b>協賛</b>　東洋興業株式会社、株式会社藤田建装、大黒家天麩羅、人形焼木村家本店・百助化粧品店　<a href="sponsors.html" style="color:var(--gold)">協賛企業のご紹介 →</a></p>
+    <p><b>映像提供</b>　台東区映像アーカイブ</p>
+    <p><b>障害者アート制作協力</b>　台東区内障害者施設の皆様、台東区社会福祉協議会、NODD</p>
+    <p><b>助成</b>　アーツカウンシル東京【芸術文化魅力創出助成】</p>
+    <p>イラスト：ハラダ チエ</p>
+  </div>
+</footer>
+
+<div class="sticky-buy">
+  <a class="a1" href="https://eplus.jp/sf/detail/4640080001-P0030001" target="_blank" rel="noopener">イープラスで買う</a>
+  <a class="a2" href="http://confetti-web.com/@/asakusa_paradise2027" target="_blank" rel="noopener">カンフェティで買う</a>
+</div>
+
+</body>
+</html>
